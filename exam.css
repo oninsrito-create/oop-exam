@@ -1,0 +1,17 @@
+body {
+    font-family: sans-serif;
+    background: #bdf0cc;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #065f0c;
+}
+
+#exam div {
+    background: #fafcfa;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}

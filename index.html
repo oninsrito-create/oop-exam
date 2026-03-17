@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>OOP Online Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-box">
+
+        <div class="logo">
+            <span>{ }</span>
+            <h2>OOP Online Exam</h2>
+        </div>
+
+        <h3>ระบบทำข้อสอบ</h3>
+        <p class="subtitle">รายวิชา การโปรแกรมเชิงวัตถุ</p>
+
+        <form id="loginForm" autocomplete="off" onsubmit="return false;">
+
+            <div class="input-group">
+                <input type="text"
+                    id="name"
+                    name="student_name"
+                    placeholder="ชื่อ-สกุล"
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <input type="text"
+                    id="studentId"
+                    name="student_id"
+                    placeholder="รหัสนักศึกษา"
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    required>
+            </div>
+
+            <button type="submit">เริ่มทำข้อสอบ</button>
+        </form>
+
+        <p class="footer-text">สำหรับนักศึกษาเท่านั้น</p>
+    </div>
+</div>
+
+<script src="exam.js"></script>
+</body>
+</html>
